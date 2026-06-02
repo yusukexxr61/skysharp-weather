@@ -1,0 +1,17 @@
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\Backgrounds\cloudy.jpg
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\Backgrounds\fog.jpg
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\Backgrounds\night.jpg
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\Backgrounds\rain.jpg
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\Backgrounds\snow.jpg
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\Backgrounds\storm.jpg
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\Backgrounds\sunny.jpg
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\XHavaDurumu.exe.config
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\XHavaDurumu.exe
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify7\XHavaDurumu.pdb
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify7\Debug\XHavaDurumu.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify7\Debug\XHavaDurumu.Properties.Resources.resources
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify7\Debug\XHavaDurumu.Form1.resources
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify7\Debug\XHavaDurumu.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify7\Debug\XHavaDurumu.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify7\Debug\XHavaDurumu.exe
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify7\Debug\XHavaDurumu.pdb

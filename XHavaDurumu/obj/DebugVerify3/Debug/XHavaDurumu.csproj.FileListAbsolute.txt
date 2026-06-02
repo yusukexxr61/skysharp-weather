@@ -1,0 +1,10 @@
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify3\XHavaDurumu.exe.config
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify3\XHavaDurumu.exe
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify3\XHavaDurumu.pdb
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify3\Debug\XHavaDurumu.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify3\Debug\XHavaDurumu.Properties.Resources.resources
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify3\Debug\XHavaDurumu.Form1.resources
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify3\Debug\XHavaDurumu.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify3\Debug\XHavaDurumu.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify3\Debug\XHavaDurumu.exe
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify3\Debug\XHavaDurumu.pdb

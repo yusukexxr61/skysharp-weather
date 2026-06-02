@@ -1,0 +1,13 @@
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify2\XHavaDurumu.exe.config
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify2\XHavaDurumu.exe
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify2\XHavaDurumu.pdb
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify2\System.Resources.Extensions.dll
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\bin\DebugVerify2\System.Formats.Nrbf.dll
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify2\Debug\XHavaDurumu.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify2\Debug\XHavaDurumu.Properties.Resources.resources
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify2\Debug\XHavaDurumu.Form1.resources
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify2\Debug\XHavaDurumu.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify2\Debug\XHavaDurumu.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify2\Debug\XHavaDur.12B1B7C9.Up2Date
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify2\Debug\XHavaDurumu.exe
+C:\Users\HP\source\repos\XHavaDurumu\XHavaDurumu\obj\DebugVerify2\Debug\XHavaDurumu.pdb
